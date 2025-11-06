@@ -1,106 +1,85 @@
-# ShabdhX - Translation App
 
-## Project info
 
-**URL**: https://lovable.dev/projects/10b457a7-e824-47ee-b308-5494aa18643e
+# **ShabdhX - Translation App**
 
-## How can I edit this code?
+## **Project Info**
 
-There are several ways of editing your application.
+A modern web-based translation application built with **React**, **TypeScript**, and **Vite**, featuring an intuitive UI and seamless language translation support.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/10b457a7-e824-47ee-b308-5494aa18643e) and start prompting.
+## **How to Edit and Run the Code**
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+### **1. Clone the Repository**
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
+# Clone the repository using the project’s Git URL
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
+# Navigate to the project directory
 cd <YOUR_PROJECT_NAME>
+```
 
-# Step 3: Install the necessary dependencies.
-npm i
+### **2. Install Dependencies**
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```sh
+npm install
+```
+
+### **3. Run the Development Server**
+
+```sh
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+This starts a local development server with **hot-reloading** for instant updates.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## **Environment Setup**
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Create the following environment files (do not commit these to Git):
 
-## Environment Setup
+### **supabase/.env**
 
-Create environment files (do not commit secrets):
-
-- supabase/.env
-  - GOOGLE_API_KEY=your_gemini_key
-  - or GEMINI_API_KEY=your_gemini_key
-  - optional: LOVABLE_API_KEY=your_gateway_key
-
-- .env.local (Vite)
-  - VITE_SUPABASE_URL=http://127.0.0.1:54321
-  - VITE_SUPABASE_PUBLISHABLE_KEY=anon_or_dev_key
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/10b457a7-e824-47ee-b308-5494aa18643e) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
-
-## Run locally (PowerShell)
-
-1) Serve Supabase translate function
 ```
-supabase functions serve translate --env-file supabase/.env
-```
-Endpoint: http://127.0.0.1:54321/functions/v1/translate
-
-2) Start frontend
-```
-npm ci
-npm run dev
+GOOGLE_API_KEY=your_gemini_key
+GEMINI_API_KEY=your_gemini_key
 ```
 
-## Deploy Supabase function
+### **.env.local (for Vite)**
+
 ```
-supabase functions deploy translate --project-ref <project-ref>
+VITE_SUPABASE_URL=http://127.0.0.1:54321
+VITE_SUPABASE_PUBLISHABLE_KEY=anon_or_dev_key
 ```
-Add GOOGLE_API_KEY/GEMINI_API_KEY (or LOVABLE_API_KEY) as function secrets.
+
+---
+
+## **Technologies Used**
+
+* ⚡ **Vite** — Frontend build tool
+* ⚛️ **React** — UI framework
+* 🟦 **TypeScript** — Type-safe development
+* 🎨 **Tailwind CSS** — Utility-first CSS framework
+* 🧩 **shadcn/ui** — Prebuilt accessible UI components
+
+---
+
+## **Deployment**
+
+You can deploy this project using any modern frontend hosting platform such as:
+
+* **Vercel**
+* **Netlify**
+* **GitHub Pages**
+* **Render**
+
+### **Deployment Example (Vercel)**
+
+1. Push your code to GitHub.
+2. Go to [vercel.com](https://vercel.com) and import your repository.
+3. Set the required environment variables in the project settings.
+4. Click **Deploy**.
+
+Your app will be live within seconds. 🚀
